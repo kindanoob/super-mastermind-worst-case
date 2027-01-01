@@ -1,5 +1,7 @@
 # Super Mastermind needs seven guesses
 
+[![DOI](https://zenodo.org/badge/github/1520422647.svg)](https://doi.org/10.5281/zenodo.25864681)
+
 Super Mastermind is the larger version of the code-breaking board game: a secret of **5 positions and 8 colours**,
 32,768 possible codes. How many guesses does a perfect player need in the worst case?
 
